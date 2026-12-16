@@ -1,0 +1,30 @@
+.container > div {
+  height: 50px;
+  width: 50px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+  font-family: sans-serif;
+}
+.font-serif { font-family: serif !important; }
+.font-mono { font-family: monospace !important; }
+
+.container {
+  width: 220px;
+  gap: 30px;
+  display: grid;
+  grid-template: repeat(2,1fr) / repeat(4, 1fr);
+}
+
+.border-blue {
+  border: 3px solid blue !important;
+}
+.blue { color: blue; }
+.bg-red { background-color: red; }
+
+.green {
+  border: 1px solid green !important;
+  background-color: green;
+}
